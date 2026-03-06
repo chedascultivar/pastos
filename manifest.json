@@ -1,0 +1,16 @@
+{
+  "name": "Manual de Pastos - Cultivar",
+  "short_name": "Pastos",
+  "description": "Herramienta infográfica para la selección y manejo de pastos sin conexión.",
+  "start_url": "pastos.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#1b5e20",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
